@@ -1,9 +1,5 @@
 # Homework 5: Neural Networks - Temperature and Housing Prediction
 
-**Course:** ECGR 4105/5105 - Deep Learning  
-**Student:** [Your Name]  
-**Semester:** Fall 2025
-
 ## Overview
 
 This assignment explores neural network fundamentals through three problems: building a nonlinear temperature prediction model, implementing linear regression for housing price prediction, and comparing shallow versus deep neural network architectures.
